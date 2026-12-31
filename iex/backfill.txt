@@ -1,5 +1,3 @@
 # Older days to load once, one YYYYMMDD per line. Leave this empty.
 # BuxLab's history starts on 2026-12-23: only days that were among IEX's five most recent trading days
 # when they were read are kept, so no older day is to be added here.
-# 31 Dec 2026: this day is read once more so that it includes Kroger (KR). The line goes once the day is saved.
-20261223
