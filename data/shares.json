@@ -76,11 +76,6 @@
 "how": "EntityCommonStockSharesOutstanding",
 "n": 208672334
 },
-"BJ": {
-"asOf": "2026-11-19",
-"how": "EntityCommonStockSharesOutstanding",
-"n": 126287049
-},
 "BLK": {
 "asOf": "2026-09-30",
 "how": "WeightedAverageNumberOfSharesOutstandingBasic",
@@ -365,6 +360,11 @@
 "asOf": "2026-10-26",
 "how": "EntityCommonStockSharesOutstanding",
 "n": 4301902335
+},
+"KR": {
+"asOf": "2026-12-08",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 582895608
 },
 "LLY": {
 "asOf": "2026-10-26",
