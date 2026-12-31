@@ -1,6 +1,35 @@
-run started 2026-12-31T14:19Z
-ok  	buxlabiex	0.002s
+run started 2026-12-31T16:29Z
+ok  	buxlabiex	0.001s
+20261223: read in 83 seconds (exit 0, 7526551436 bytes)
+Traceback (most recent call last):
+  File "/home/runner/work/buxlab-data/buxlab-data/repo/iex/day.py", line 29, in <module>
+    with open(tmp, 'w') as f:
+         ~~~~^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'iex/days/2026-12-23.tmp'
+20261224: read in 49 seconds (exit 0, 4537259268 bytes)
+Traceback (most recent call last):
+  File "/home/runner/work/buxlab-data/buxlab-data/repo/iex/day.py", line 29, in <module>
+    with open(tmp, 'w') as f:
+         ~~~~^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'iex/days/2026-12-24.tmp'
 20261225: no IEX file (not a trading day, or not posted yet)
+20261228: read in 68 seconds (exit 0, 6316264976 bytes)
+Traceback (most recent call last):
+  File "/home/runner/work/buxlab-data/buxlab-data/repo/iex/day.py", line 29, in <module>
+    with open(tmp, 'w') as f:
+         ~~~~^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'iex/days/2026-12-28.tmp'
+20261229: read in 75 seconds (exit 0, 6915182320 bytes)
+Traceback (most recent call last):
+  File "/home/runner/work/buxlab-data/buxlab-data/repo/iex/day.py", line 29, in <module>
+    with open(tmp, 'w') as f:
+         ~~~~^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'iex/days/2026-12-29.tmp'
+20261230: read in 87 seconds (exit 0, 8113922686 bytes)
+Traceback (most recent call last):
+  File "/home/runner/work/buxlab-data/buxlab-data/repo/iex/day.py", line 29, in <module>
+    with open(tmp, 'w') as f:
+         ~~~~^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'iex/days/2026-12-30.tmp'
 20261231: no IEX file (not a trading day, or not posted yet)
-NOCHANGE newest IEX day 2026-12-30, app date 2026-12-30
-lab.json: prices 2026-12-30 charts 2026-12-30 stories 71
+FAILED no IEX days saved
