@@ -1,5 +1,5 @@
-run started 2026-12-31T11:05Z
-ok  	buxlabiex	0.002s
+run started 2026-12-31T11:59Z
+ok  	buxlabiex	0.005s
 20261225: no IEX file (not a trading day, or not posted yet)
 20261231: no IEX file (not a trading day, or not posted yet)
 NOCHANGE newest IEX day 2026-12-30, app date 2026-12-30
