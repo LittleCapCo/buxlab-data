@@ -1,16 +1,6 @@
-run started 2026-12-31T16:36Z
+run started 2026-12-31T16:46Z
 ok  	buxlabiex	0.002s
-20261223: read in 108 seconds (exit 0, 7526551436 bytes)
-2026-12-23: saved 144 companies
-20261224: read in 60 seconds (exit 0, 4537259268 bytes)
-2026-12-24: saved 144 companies
 20261225: no IEX file (not a trading day, or not posted yet)
-20261228: read in 88 seconds (exit 0, 6316264976 bytes)
-2026-12-28: saved 144 companies
-20261229: read in 93 seconds (exit 0, 6915182320 bytes)
-2026-12-29: saved 144 companies
-20261230: read in 112 seconds (exit 0, 8113922686 bytes)
-2026-12-30: saved 144 companies
 20261231: no IEX file (not a trading day, or not posted yet)
 NOCHANGE newest IEX day 2026-12-30, app date 2026-12-30
 lab.json: prices 2026-12-30 charts 2026-12-30 stories 71
