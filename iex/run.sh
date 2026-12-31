@@ -18,6 +18,8 @@ limit=$(( ${MINUTES:-300} * 60 ))
 (cd iex && go test ./... && go build -o /tmp/buxlab-iex .) || exit 1
 python3 -I -c 'import json;s=open("data/prices.js").read();print("\n".join(sorted(json.JSONDecoder().raw_decode(s[s.index("window.PRICES=")+14:])[0]["p"])))' > /tmp/symbols.txt || exit 1
 [ "$(wc -l < /tmp/symbols.txt)" -ge 100 ] || { echo "company list looks wrong"; exit 1; }
+# git keeps no empty folders, so the days folder is made here if every saved day has been cleared
+mkdir -p iex/days
 touch iex/incomplete.txt iex/failed.txt
 
 save() { # save MESSAGE: commit what changed under iex/ and push it
