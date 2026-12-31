@@ -2,8 +2,9 @@
 
 Data provided for free by IEX. By accessing or using IEX Historical Data, you agree to the [IEX Historical Data Terms of Use](https://www.iex.io/legal/hist-data-terms).
 
-Days saved: 1 (2026-12-23 to 2026-12-23)
+Days saved: 2 (2026-12-23 to 2026-12-24)
 
 | Day | Companies on IEX | Not on IEX | Close within 0.25% | Close within 0.5% | Biggest gap |
 |---|---|---|---|---|---|
+| 2026-12-24 | 144 | none | 144 | 144 | 0.01% KR |
 | 2026-12-23 | 144 | none | 143 | 143 | 1.30% KR |

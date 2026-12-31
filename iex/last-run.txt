@@ -2,3 +2,5 @@ run started 2026-12-31T16:36Z
 ok  	buxlabiex	0.002s
 20261223: read in 108 seconds (exit 0, 7526551436 bytes)
 2026-12-23: saved 144 companies
+20261224: read in 60 seconds (exit 0, 4537259268 bytes)
+2026-12-24: saved 144 companies
