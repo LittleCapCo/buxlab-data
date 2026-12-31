@@ -7,3 +7,5 @@ ok  	buxlabiex	0.002s
 20261225: no IEX file (not a trading day, or not posted yet)
 20261228: read in 88 seconds (exit 0, 6316264976 bytes)
 2026-12-28: saved 144 companies
+20261229: read in 93 seconds (exit 0, 6915182320 bytes)
+2026-12-29: saved 144 companies
