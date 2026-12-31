@@ -1,0 +1,41 @@
+# Once a month, refreshes each company's share count from the SEC's free public
+# data (data.sec.gov), for the app's estimated market cap. The SEC asks automated
+# readers to name themselves; tools/secshares.py names LittleCapCo.
+name: Share counts
+on:
+  schedule:
+    - cron: '41 14 3 * *'
+  push:
+    branches: [main]
+    paths: ['tools/shares-reviewed.json', '.github/workflows/shares.yml']
+permissions:
+  contents: read
+concurrency:
+  group: shares
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'LittleCapCo/buxlab-data'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write # to save data/shares.json
+    steps:
+      - name: Get the code
+        run: git clone -q --depth 1 --branch main "https://github.com/${GITHUB_REPOSITORY}" repo
+      - name: Read share counts from the SEC
+        working-directory: repo
+        run: python3 -I tools/secshares.py data/prices.js tools/shares-reviewed.json data/shares.json
+      - name: Save
+        working-directory: repo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "LittleCapCo"
+          git config user.email "lilcapco@gmail.com"
+          git add data/shares.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "Share counts from SEC filings"
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}"
+          for i in 1 2 3 4 5; do git pull -q --rebase "$remote" main && git push -q "$remote" HEAD:main && exit 0; sleep 10; done
+          exit 1

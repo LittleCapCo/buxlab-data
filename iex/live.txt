@@ -1,0 +1,3 @@
+Live since 2026-12-31.
+While this file exists, the daily IEX job builds the app's prices, charts and lab.json from the days saved in iex/days.
+The history starts on 2026-12-23 (the five most recent trading days at the switch) and grows by one day each market day.

@@ -1,0 +1,726 @@
+{
+"notes": [],
+"shares": {
+"AAL": {
+"asOf": "2027-07-17",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 661969951
+},
+"AAPL": {
+"asOf": "2026-10-23",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 14532182000
+},
+"ABNB": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 593000000
+},
+"ABT": {
+"asOf": "2026-09-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 1731941601
+},
+"ADBE": {
+"asOf": "2026-09-18",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 389200000
+},
+"ALGN": {
+"asOf": "2026-10-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 70487053
+},
+"ALL": {
+"asOf": "2026-10-19",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 247449496
+},
+"AMC": {
+"asOf": "2026-11-03",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 892604638
+},
+"AMD": {
+"asOf": "2026-10-28",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 1640087251
+},
+"AMZN": {
+"asOf": "2026-10-21",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 10813138306
+},
+"ANT": {
+"asOf": "2026-11-20",
+"how": "checked by hand",
+"n": 13366642276
+},
+"AXP": {
+"asOf": "2026-10-15",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 670552018
+},
+"BAC": {
+"asOf": "2026-10-29",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 6900209006
+},
+"BBW": {
+"asOf": "2026-12-09",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 11982234
+},
+"BBY": {
+"asOf": "2026-11-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 208672334
+},
+"BJ": {
+"asOf": "2026-11-19",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 126287049
+},
+"BLK": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 155100000
+},
+"BROS": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 137941000
+},
+"C": {
+"asOf": "2026-01-31",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 1749319009
+},
+"CAVA": {
+"asOf": "2026-10-28",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 116843466
+},
+"CL": {
+"asOf": "2026-09-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 794920513
+},
+"CLX": {
+"asOf": "2026-10-19",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 121147396
+},
+"CMCSA": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 3572000000
+},
+"CMG": {
+"asOf": "2026-10-26",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 1264975000
+},
+"CNK": {
+"asOf": "2026-03-31",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 114700000
+},
+"COF": {
+"asOf": "2026-09-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 601533153
+},
+"COO": {
+"asOf": "2026-11-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 187228995
+},
+"COST": {
+"asOf": "2026-12-09",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 443773236
+},
+"CROX": {
+"asOf": "2026-10-22",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 45725039
+},
+"CSCO": {
+"asOf": "2026-11-12",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 3942448184
+},
+"CVS": {
+"asOf": "2026-10-28",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 1279474188
+},
+"CVX": {
+"asOf": "2026-09-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 1965421686
+},
+"DAL": {
+"asOf": "2026-09-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 657912380
+},
+"DASH": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 434750000
+},
+"DECK": {
+"asOf": "2026-10-08",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 133479987
+},
+"DELL": {
+"asOf": "2026-10-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 643000000
+},
+"DIS": {
+"asOf": "2026-11-11",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 1708029668
+},
+"DNUT": {
+"asOf": "2026-10-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 173500000
+},
+"DPZ": {
+"asOf": "2026-10-06",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 32896056
+},
+"DUOL": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfDilutedSharesOutstanding",
+"n": 49930000
+},
+"DXCM": {
+"asOf": "2026-10-22",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 372950922
+},
+"EBAY": {
+"asOf": "2026-10-23",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 439000000
+},
+"ED": {
+"asOf": "2026-10-31",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 371133760
+},
+"ETSY": {
+"asOf": "2026-10-23",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 86205886
+},
+"EXPE": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 120632000
+},
+"F": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 3990000000
+},
+"FDX": {
+"asOf": "2026-10-26",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 234199353
+},
+"FIVE": {
+"asOf": "2026-12-02",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 53360686
+},
+"FOXA": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 421000000
+},
+"FSLR": {
+"asOf": "2026-10-23",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 107481151
+},
+"FUN": {
+"asOf": "2026-10-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 102309821
+},
+"GAP": {
+"asOf": "2026-11-17",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 352168241
+},
+"GIS": {
+"asOf": "2026-12-10",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 534890109
+},
+"GM": {
+"asOf": "2026-10-09",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 843549423
+},
+"GME": {
+"asOf": "2026-12-03",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 504885143
+},
+"GOOGL": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 12256000000
+},
+"GRMN": {
+"asOf": "2026-10-23",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 192695298
+},
+"GS": {
+"asOf": "2026-10-16",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 288434583
+},
+"HAS": {
+"asOf": "2026-10-23",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 139862589
+},
+"HD": {
+"asOf": "2026-11-17",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 997852247
+},
+"HLT": {
+"asOf": "2026-10-22",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 222504355
+},
+"HSY": {
+"asOf": "2025-12-31",
+"how": "CommonStockSharesOutstanding",
+"n": 202839656
+},
+"IBM": {
+"asOf": "2026-09-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 945120805
+},
+"IDXX": {
+"asOf": "2026-10-28",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 78786265
+},
+"INTC": {
+"asOf": "2026-10-23",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 5315000000
+},
+"INTU": {
+"asOf": "2026-11-12",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 264015000
+},
+"JBLU": {
+"asOf": "2026-09-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 377351854
+},
+"JMKE": {
+"asOf": "2026-09-27",
+"how": "WeightedAverageNumberOfDilutedSharesOutstanding",
+"n": 318000000
+},
+"JNJ": {
+"asOf": "2026-10-15",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 2407310266
+},
+"JPM": {
+"asOf": "2026-09-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 2655609509
+},
+"KHC": {
+"asOf": "2026-10-31",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 1183828946
+},
+"KMB": {
+"asOf": "2026-11-02",
+"how": "checked by hand",
+"n": 614000000
+},
+"KO": {
+"asOf": "2026-10-26",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 4301902335
+},
+"LLY": {
+"asOf": "2026-10-26",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 940745031
+},
+"LOW": {
+"asOf": "2026-11-23",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 561047916
+},
+"LULU": {
+"asOf": "2026-12-02",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 102801615
+},
+"LUV": {
+"asOf": "2026-10-21",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 489602380
+},
+"LYFT": {
+"asOf": "2026-10-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 377896271
+},
+"M": {
+"asOf": "2026-11-28",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 259143698
+},
+"MA": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 883000000
+},
+"MANU": {
+"asOf": "2025-12-31",
+"how": "WeightedAverageShares",
+"n": 172434000
+},
+"MAR": {
+"asOf": "2026-10-26",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 257504397
+},
+"MAT": {
+"asOf": "2026-10-26",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 285500000
+},
+"MCD": {
+"asOf": "2026-09-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 705784744
+},
+"MDLZ": {
+"asOf": "2026-10-26",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 1265838379
+},
+"MDT": {
+"asOf": "2026-11-27",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 1226395350
+},
+"META": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 2552000000
+},
+"MRK": {
+"asOf": "2026-10-31",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 2465245688
+},
+"MRNA": {
+"asOf": "2026-10-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 404620975
+},
+"MS": {
+"asOf": "2026-10-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 1563043865
+},
+"MSFT": {
+"asOf": "2026-10-22",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 7426194552
+},
+"MU": {
+"asOf": "2026-12-10",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 1130655076
+},
+"NDAQ": {
+"asOf": "2026-10-16",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 554962751
+},
+"NEE": {
+"asOf": "2026-03-31",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 2085341456
+},
+"NFLX": {
+"asOf": "2026-09-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 4106325903
+},
+"NKE": {
+"asOf": "2026-08-31",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 1483600000
+},
+"NVDA": {
+"asOf": "2026-12-07",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 24000000000
+},
+"PEP": {
+"asOf": "2026-10-01",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 1362741092
+},
+"PFE": {
+"asOf": "2026-10-28",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 5699853733
+},
+"PG": {
+"asOf": "2026-09-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 2317783143
+},
+"PGR": {
+"asOf": "2026-10-01",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 579362175
+},
+"PINS": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 588708000
+},
+"PLAY": {
+"asOf": "2026-12-08",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 34881094
+},
+"PLNT": {
+"asOf": "2026-09-30",
+"how": "checked by hand",
+"n": 77000000
+},
+"PRKS": {
+"asOf": "2026-10-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 45437213
+},
+"PTON": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfDilutedSharesOutstanding",
+"n": 525438792
+},
+"PYPL": {
+"asOf": "2026-10-21",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 830658298
+},
+"RBLX": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 715936000
+},
+"RDDT": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 192596948
+},
+"SBUX": {
+"asOf": "2026-11-05",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 1140100000
+},
+"SCHW": {
+"asOf": "2026-10-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 1726007705
+},
+"SHAK": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 40399000
+},
+"SHW": {
+"asOf": "2026-09-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 241588072
+},
+"SKYD": {
+"asOf": "2026-12-31",
+"how": "checked by hand",
+"n": 5040000000
+},
+"SNAP": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 1693497000
+},
+"SONY": {
+"asOf": "2025-03-31",
+"how": "checked by hand",
+"n": 6150000000
+},
+"SPCX": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 11942000000
+},
+"SPHR": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 36336000
+},
+"SPOT": {
+"asOf": "2025-12-31",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 205832527
+},
+"T": {
+"asOf": "2026-10-15",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 6736473433
+},
+"TGT": {
+"asOf": "2026-11-18",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 452742139
+},
+"TMUS": {
+"asOf": "2026-10-23",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 1059272571
+},
+"TSLA": {
+"asOf": "2026-10-15",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 3952757946
+},
+"TTWO": {
+"asOf": "2026-10-26",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 187213488
+},
+"U": {
+"asOf": "2026-10-28",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 443828709
+},
+"UAA": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 429679000
+},
+"UAL": {
+"asOf": "2026-10-15",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 324894375
+},
+"UBER": {
+"asOf": "2026-10-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 2041898070
+},
+"ULTA": {
+"asOf": "2026-11-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 41986162
+},
+"UNH": {
+"asOf": "2026-10-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 896022611
+},
+"UPS": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 851000000
+},
+"V": {
+"asOf": "2026-09-30",
+"how": "checked by hand",
+"n": 1860000000
+},
+"VZ": {
+"asOf": "2026-09-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 4144598336
+},
+"WEN": {
+"asOf": "2026-10-29",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 191242899
+},
+"WFC": {
+"asOf": "2026-10-19",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 3001850317
+},
+"WHR": {
+"asOf": "2026-10-23",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 65736711
+},
+"WING": {
+"asOf": "2026-10-27",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 27053133
+},
+"WMG": {
+"asOf": "2026-05-04",
+"how": "checked by hand",
+"n": 521615528
+},
+"WMT": {
+"asOf": "2026-11-25",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 7918469898
+},
+"WRBY": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 124707000
+},
+"XOM": {
+"asOf": "2026-09-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 4079222444
+},
+"XYZ": {
+"asOf": "2026-09-30",
+"how": "WeightedAverageNumberOfSharesOutstandingBasic",
+"n": 602507000
+},
+"YUM": {
+"asOf": "2026-10-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 268258657
+},
+"ZTS": {
+"asOf": "2026-10-30",
+"how": "EntityCommonStockSharesOutstanding",
+"n": 406316147
+}
+},
+"source": "Share counts from company filings with the U.S. Securities and Exchange Commission (data.sec.gov)."
+}

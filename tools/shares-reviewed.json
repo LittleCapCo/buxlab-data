@@ -1,0 +1,10 @@
+{
+  "note": "Share counts checked by hand, for companies whose SEC data file has no usable total (several share classes, a new listing, or a recent deal). Each stays in use until the SEC's data has a newer count than asOf.",
+  "ANT":  {"n": 13366642276, "asOf": "2026-11-20", "source": "Final prospectus: 13,219,642,276 shares of all classes after the offering, plus the 147,000,000-share option used in full"},
+  "KMB":  {"n": 614000000,   "asOf": "2026-11-02", "source": "Form 10-Q: about 333 million shares, plus about 281.1 million issued for Kenvue on November 2, 2026"},
+  "PLNT": {"n": 77000000,    "asOf": "2026-09-30", "source": "Company's 2026 outlook: about 77.0 million weighted-average shares, counting both classes"},
+  "SKYD": {"n": 5040000000,  "asOf": "2026-12-31", "source": "Form 10-Q: 31.5 million Class A and 1,092.9 million Class B shares, plus about 3.92 billion Class B shares issued for the Warner Bros. Discovery deal"},
+  "SONY": {"n": 6150000000,  "asOf": "2025-03-31", "source": "Form 20-F data: number of shares outstanding"},
+  "V":    {"n": 1860000000,  "asOf": "2026-09-30", "source": "Form 10-K: about 1.72 billion Class A shares, about 92.6% of all classes counted as Class A"},
+  "WMG":  {"n": 521615528,   "asOf": "2026-05-04", "source": "Form 10-Q cover: 146,235,215 Class A and 375,380,313 Class B shares"}
+}

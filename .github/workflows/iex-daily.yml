@@ -1,0 +1,35 @@
+# Saves each day's IEX prices for BuxLab's companies in iex/days. Once iex/live.txt
+# exists it also builds lab.json, the file the app downloads, from those days.
+# IEX posts a day's file that night or the next morning (US Eastern time).
+name: IEX daily prices
+on:
+  schedule:
+    - cron: '23 3-13 * * 2-6'
+    - cron: '23 21 * * 1-5'
+  push:
+    branches: [main]
+    paths: ['iex/backfill.txt', 'iex/live.txt', 'data/news.js', 'data/shares.json', 'data/splits-confirmed.json', '.github/workflows/iex-daily.yml']
+permissions:
+  contents: read
+concurrency:
+  group: iex-daily
+  cancel-in-progress: false
+jobs:
+  save:
+    if: github.repository == 'LittleCapCo/buxlab-data'
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    permissions:
+      contents: write # to save the day's prices in iex/days
+      issues: write # to tell the owner when something needs a look
+    steps:
+      - name: Get the code
+        run: git clone -q --depth 1 --branch main "https://github.com/${GITHUB_REPOSITORY}" repo
+      - name: Save new days
+        working-directory: repo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "LittleCapCo"
+          git config user.email "lilcapco@gmail.com"
+          iex/run.sh
