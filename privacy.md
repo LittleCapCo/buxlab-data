@@ -12,4 +12,6 @@ To erase progress, use **Start over** under **Grown-ups only**, or delete the ap
 
 If you email us, we use your message and address only to reply.
 
+BuxLab is published by LittleCapCo LLC.
+
 **Questions:** support@lilcapco.com

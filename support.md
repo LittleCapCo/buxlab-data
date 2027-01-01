@@ -18,4 +18,6 @@ Under **Grown-ups only**, hold the erase button for 3 seconds.
 **Is this real money?**
 No. It is pretend money only, and nothing here is financial advice.
 
+BuxLab is published by LittleCapCo LLC.
+
 [Privacy Policy](privacy.md)
