@@ -2,7 +2,7 @@
 
 A pretend-money stock market game for learning, from LittleCapCo.
 
-**Contact:** lilcapco@gmail.com (for parents and other grown-ups)
+**Contact:** support@lilcapco.com (for parents and other grown-ups)
 
 ## Common questions
 

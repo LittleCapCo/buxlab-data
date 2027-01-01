@@ -1,7 +1,7 @@
 # buxlab-data
 
 Prices, charts and news for BuxLab, from LittleCapCo.
-Contact: lilcapco@gmail.com
+Contact: support@lilcapco.com
 
 ## IEX data
 

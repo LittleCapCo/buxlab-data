@@ -5,7 +5,7 @@
 import gzip, json, os, sys, time, urllib.request
 prices_path, reviewed_path, out_path = sys.argv[1:4]
 saved = sys.argv[4] if len(sys.argv) > 4 else None
-UA = {'User-Agent': 'LittleCapCo lilcapco@gmail.com', 'Accept-Encoding': 'gzip'}
+UA = {'User-Agent': 'LittleCapCo support@lilcapco.com', 'Accept-Encoding': 'gzip'}
 TAGS = [('dei', 'EntityCommonStockSharesOutstanding'), ('us-gaap', 'WeightedAverageNumberOfSharesOutstandingBasic'),
         ('us-gaap', 'CommonStockSharesOutstanding'), ('ifrs-full', 'NumberOfSharesOutstanding'),
         ('ifrs-full', 'WeightedAverageShares'), ('us-gaap', 'WeightedAverageNumberOfDilutedSharesOutstanding')]
