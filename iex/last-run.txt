@@ -1,6 +1,5 @@
-run started 2027-01-01T21:56Z
-ok  	buxlabiex	0.003s
-20261225: no IEX file (not a trading day, or not posted yet)
+run started 2027-01-02T00:20Z
+ok  	buxlabiex	0.002s
 20270101: no IEX file (not a trading day, or not posted yet)
 NOCHANGE newest IEX day 2026-12-31, app date 2026-12-31
-lab.json: prices 2026-12-31 charts 2026-12-31 stories 71
+lab.json: prices 2026-12-31 charts 2026-12-31 stories 88
